@@ -12,7 +12,7 @@ NEW = GEN / "new_urls.txt"
 esc = html.unescape
 
 TAGS = "#landlord #realestate #property #rental"
-STORE_LINK = "https://pinterest.com/nedir_nasil"
+STORE_LINK = "https://pinterest.com/tabserve"
 
 
 def toot(instance, token, status, lang):

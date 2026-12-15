@@ -13,7 +13,7 @@ PDS = "https://bsky.social"
 esc = html.unescape
 
 TAGS = "#recipe #dinner #easyrecipes #homecooking #weeknightdinner"
-STORE_LINK = "https://pinterest.com/nedir_nasil"
+STORE_LINK = "https://pinterest.com/tabserve"
 
 
 def local_html(url):

@@ -11,7 +11,7 @@ import os, re, sys, json, html, time, datetime, urllib.request, urllib.error, ur
 from pathlib import Path
 
 SOCIAL = [("YouTube","https://youtube.com/@tabserve"),("Instagram","https://instagram.com/tabservee"),
-          ("TikTok","https://tiktok.com/@tabserve"),("Pinterest","https://pinterest.com/nedir_nasil")]
+          ("TikTok","https://tiktok.com/@tabserve"),("Pinterest","https://pinterest.com/tabserve")]
 
 def _svg(d): return f'<svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="{d}"/></svg>'
 ICON = {
@@ -74,7 +74,7 @@ CLAUDE_MODEL = os.environ.get("BLOG_MODEL", "claude-sonnet-4-6")
 _gemini_ok = None  # çalıştığı doğrulanan model (cache)
 
 APPS = {
- "recipes": {"tag":"Recipes", "cta":'<div class="appcta"><b>📌 Loved this recipe?</b><p>Save it to Pinterest so you can find it again next time you\'re planning dinner — and follow along for a new easy recipe a few times a week.</p><div class="appbadges"><a class="ghost" href="https://pinterest.com/nedir_nasil">Follow on Pinterest →</a></div></div>',
+ "recipes": {"tag":"Recipes", "cta":'<div class="appcta"><b>📌 Loved this recipe?</b><p>Save it to Pinterest so you can find it again next time you\'re planning dinner — and follow along for a new easy recipe a few times a week.</p><div class="appbadges"><a class="ghost" href="https://pinterest.com/tabserve">Follow on Pinterest →</a></div></div>',
               "name":SITE_NAME,"one":"a home cooking blog with tested, no-fuss weeknight recipes"},
 }
 
@@ -263,7 +263,7 @@ __BODY__
     <div class="foot-col">
       <p class="fh">Recipes</p>
       <a href="/blog/">All Recipes</a>
-      <a href="https://pinterest.com/nedir_nasil">Pinterest</a>
+      <a href="https://pinterest.com/tabserve">Pinterest</a>
     </div>
     <div class="foot-col">
       <p class="fh">Company</p>
@@ -688,7 +688,7 @@ def rebuild_index(posts):
     <div class="foot-col">
       <p class="fh">Recipes</p>
       <a href="/blog/">All Recipes</a>
-      <a href="https://pinterest.com/nedir_nasil">Pinterest</a>
+      <a href="https://pinterest.com/tabserve">Pinterest</a>
     </div>
     <div class="foot-col">
       <p class="fh">Company</p>

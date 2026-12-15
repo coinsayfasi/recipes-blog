@@ -13,7 +13,7 @@ API = "https://api.telegram.org"
 esc = html.unescape
 
 TAGS = "#landlord #realestate #property #rental"
-STORE_LINK = "https://pinterest.com/nedir_nasil"
+STORE_LINK = "https://pinterest.com/tabserve"
 
 
 def local_html(url):
